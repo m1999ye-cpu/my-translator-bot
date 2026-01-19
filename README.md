@@ -1,0 +1,2 @@
+# my-translator-bot
+Iggkggigkkggigkjvkkg
